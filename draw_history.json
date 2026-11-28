@@ -2,6 +2,7 @@
   "schema_version": 1,
   "lotteries": {
     "kl8": [
+      {"issue":"2026318","draw_date":"2026/11/28","numbers":[3,9,10,14,19,20,23,30,35,40,43,44,49,53,55,56,69,73,77,80],"source":"https://www.cwl.gov.cn/cwl_admin/front/cwlkj/search/kjxx/findDrawNotice","verification":"verified"},
       {"issue":"2026317","draw_date":"2026/11/27","numbers":[5,7,9,11,12,13,14,23,31,34,38,44,46,49,50,55,56,65,68,69],"source":"https://www.cwl.gov.cn/cwl_admin/front/cwlkj/search/kjxx/findDrawNotice","verification":"verified"},
       {"issue":"2026316","draw_date":"2026/11/26","numbers":[8,14,15,16,17,21,25,35,36,44,45,46,49,53,61,66,70,71,76,80],"source":"https://www.cwl.gov.cn/cwl_admin/front/cwlkj/search/kjxx/findDrawNotice","verification":"verified"},
       {"issue":"2026315","draw_date":"2026/11/25","numbers":[6,7,8,10,13,20,26,32,34,46,50,56,58,60,63,66,68,71,77,78],"source":"https://www.cwl.gov.cn/cwl_admin/front/cwlkj/search/kjxx/findDrawNotice","verification":"verified"},
@@ -2385,6 +2386,7 @@
       {"issue":"2025047","draw_date":"2025/04/29","numbers":[1,14,21,22,23,31,12],"source":"https://www.cwl.gov.cn/","verification":"verified","prizes":{"1":10000000.0,"2":152770.0,"3":3000.0,"4":200.0,"5":10.0,"6":5.0}}
     ],
     "dlt": [
+      {"issue":"26136","draw_date":"2026/11/28","numbers":[1,12,24,28,32,1,8],"source":"https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry","verification":"verified","prizes":{"1":8485209.0,"2":207902.0,"3":5000.0,"4":300.0,"5":150.0,"6":15.0,"7":5.0}},
       {"issue":"26135","draw_date":"2026/11/25","numbers":[1,8,20,24,33,3,4],"source":"https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry","verification":"verified","prizes":{"1":9146014.0,"2":149283.0,"3":5000.0,"4":300.0,"5":150.0,"6":15.0,"7":5.0}},
       {"issue":"26134","draw_date":"2026/11/23","numbers":[4,15,17,24,31,6,9],"source":"https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry","verification":"verified","prizes":{"1":6208303.0,"2":24835.0,"3":5000.0,"4":300.0,"5":150.0,"6":15.0,"7":5.0}},
       {"issue":"26133","draw_date":"2026/11/21","numbers":[10,11,25,30,32,9,10],"source":"https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry","verification":"verified","prizes":{"1":7367247.0,"2":140410.0,"3":5000.0,"4":300.0,"5":150.0,"6":15.0,"7":5.0}},
