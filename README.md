@@ -8,9 +8,9 @@
 
 | 彩种 | 收录期数 | 最新归档期次 | 在线查阅 | 结构化数据 |
 | --- | ---: | --- | --- | --- |
-| 快乐8（福彩） | 2142 | `2026321（2026/12/01）` | [查看完整历史](./history/kl8.md) | [ls.json](./ls.json) |
+| 快乐8（福彩） | 2143 | `2026322（2026/12/02）` | [查看完整历史](./history/kl8.md) | [ls.json](./ls.json) |
 | 双色球（福彩） | 243 | `2026138（2026/12/01）` | [查看完整历史](./history/ssq.md) | [ssq_history.csv](./ssq_history.csv) |
-| 大乐透（体彩） | 229 | `26137（2026/11/30）` | [查看完整历史](./history/dlt.md) | [dlt_history.csv](./dlt_history.csv) |
+| 大乐透（体彩） | 230 | `26138（2026/12/02）` | [查看完整历史](./history/dlt.md) | [dlt_history.csv](./dlt_history.csv) |
 
 ---
 
