@@ -2,6 +2,7 @@
   "schema_version": 1,
   "lotteries": {
     "kl8": [
+      {"issue":"2026338","draw_date":"2026/12/18","numbers":[2,8,9,13,16,20,24,25,28,32,38,39,48,49,55,63,67,73,76,77],"source":"https://www.cwl.gov.cn/cwl_admin/front/cwlkj/search/kjxx/findDrawNotice","verification":"verified"},
       {"issue":"2026337","draw_date":"2026/12/17","numbers":[4,5,7,9,12,26,27,31,33,35,36,37,40,45,48,57,58,73,79,80],"source":"https://www.cwl.gov.cn/cwl_admin/front/cwlkj/search/kjxx/findDrawNotice","verification":"verified"},
       {"issue":"2026336","draw_date":"2026/12/16","numbers":[3,4,5,12,17,19,20,25,31,33,34,37,38,39,40,49,56,57,78,80],"source":"https://www.cwl.gov.cn/cwl_admin/front/cwlkj/search/kjxx/findDrawNotice","verification":"verified"},
       {"issue":"2026335","draw_date":"2026/12/15","numbers":[5,9,13,14,15,17,24,31,33,40,42,43,48,51,52,57,68,71,75,80],"source":"https://www.cwl.gov.cn/cwl_admin/front/cwlkj/search/kjxx/findDrawNotice","verification":"verified"},
