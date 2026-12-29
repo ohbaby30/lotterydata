@@ -2,6 +2,7 @@
   "schema_version": 1,
   "lotteries": {
     "kl8": [
+      {"issue":"2026349","draw_date":"2026/12/29","numbers":[4,7,12,15,16,21,22,26,30,34,35,56,57,59,64,68,70,71,76,80],"source":"https://www.cwl.gov.cn/cwl_admin/front/cwlkj/search/kjxx/findDrawNotice","verification":"verified"},
       {"issue":"2026348","draw_date":"2026/12/28","numbers":[5,8,10,19,23,28,29,30,32,36,47,49,50,52,56,58,64,65,68,70],"source":"https://www.cwl.gov.cn/cwl_admin/front/cwlkj/search/kjxx/findDrawNotice","verification":"verified"},
       {"issue":"2026347","draw_date":"2026/12/27","numbers":[1,4,8,18,19,20,24,28,29,41,43,49,63,65,67,68,70,72,73,76],"source":"https://www.cwl.gov.cn/cwl_admin/front/cwlkj/search/kjxx/findDrawNotice","verification":"verified"},
       {"issue":"2026346","draw_date":"2026/12/26","numbers":[3,6,13,19,23,27,31,37,38,39,45,53,59,61,63,64,65,71,72,74],"source":"https://www.cwl.gov.cn/cwl_admin/front/cwlkj/search/kjxx/findDrawNotice","verification":"verified"},
@@ -2173,6 +2174,7 @@
       {"issue":"2020001","draw_date":"2020/10/28","numbers":[6,8,15,27,28,30,37,38,39,44,46,49,51,52,59,70,75,77,78,80],"source":"https://www.cwl.gov.cn/","verification":"verified"}
     ],
     "ssq": [
+      {"issue":"2026150","draw_date":"2026/12/29","numbers":[5,7,15,18,27,32,3],"source":"https://www.cwl.gov.cn/cwl_admin/front/cwlkj/search/kjxx/findDrawNotice","verification":"verified","prizes":{"1":7791586.0,"2":100935.0,"3":3000.0,"4":200.0,"5":10.0,"6":5.0}},
       {"issue":"2026149","draw_date":"2026/12/27","numbers":[2,6,17,19,24,27,12],"source":"https://www.cwl.gov.cn/cwl_admin/front/cwlkj/search/kjxx/findDrawNotice","verification":"verified","prizes":{"1":7543526.0,"2":258488.0,"3":3000.0,"4":200.0,"5":10.0,"6":5.0}},
       {"issue":"2026148","draw_date":"2026/12/24","numbers":[4,13,19,22,23,29,13],"source":"https://www.cwl.gov.cn/cwl_admin/front/cwlkj/search/kjxx/findDrawNotice","verification":"verified","prizes":{"1":7678942.0,"2":234994.0,"3":3000.0,"4":200.0,"5":10.0,"6":5.0}},
       {"issue":"2026147","draw_date":"2026/12/22","numbers":[9,10,17,19,29,33,12],"source":"https://www.cwl.gov.cn/cwl_admin/front/cwlkj/search/kjxx/findDrawNotice","verification":"verified","prizes":{"1":6977421.0,"2":116593.0,"3":3000.0,"4":200.0,"5":10.0,"6":5.0}},
